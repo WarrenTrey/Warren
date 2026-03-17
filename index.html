@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    <title>Warren Nyanhete - Software Developer</title>
+    
+    <!-- Mobile optimizations -->
+    <meta name="theme-color" content="#0a0f1e" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+    
+    <!-- Preload critical assets -->
+    <link rel="preload" as="video" href="videos/hero-video.mp4" type="video/mp4" />
+    <link rel="preload" as="image" href="images/Wadzo.jpg" />
+    
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        (function(){
+          emailjs.init({
+          publicKey: "jtm0BtY2Hh-Q8tnrt",
+        });
+        })();
+    </script>
+    
+    <!-- Mobile detection and optimization script -->
+    <script>
+      // Check if on mobile
+      const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+      
+      if (isMobile) {
+        document.documentElement.classList.add('mobile-device');
+        
+        // Test if videos can autoplay
+        const videoTest = document.createElement('video');
+        videoTest.autoplay = true;
+        videoTest.muted = true;
+        videoTest.play().catch(() => {
+          document.documentElement.classList.add('no-video');
+        });
+      }
+    </script>
+    
+    <!-- Fallback styles for no-video -->
+    <style>
+      .no-video .back-vid,
+      .no-video .blackhole-box video {
+        display: none;
+      }
+      .no-video .container {
+        background: linear-gradient(135deg, #0a0f1e 0%, #1a1f35 100%);
+      }
+      .mobile-device .autoBlur,
+      .mobile-device .autoDisplay,
+      .mobile-device .fadeInRight {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+      }
+    </style>
+    
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Background video with mobile fallback -->
+      <video
+        class="back-vid"
+        loop
+        autoplay
+        muted
+        playsinline
+        webkit-playsinline
+        src="videos/galaxy.mp4"
+        type="video/mp4"
+      ></video>
+
+      <header>
+        <div class="left">
+          <img src="images/Wadzo.jpg" alt="Warren Nyanhete logo" />
+          <h1><span style="color: #72a1de">Warren</span> Nyanhete</h1>
+        </div>
+
+        <ul>
+          <li><a href="#info-section">About</a></li>
+          <li><a href="#skills-section">Skills</a></li>
+          <li><a href="#my-projects">Projects</a></li>
+        </ul>
+
+        <div class="box-icons">
+          <a href="https://wa.me/263713983192" target="_blank" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+          <a href="https://github.com/WarrenTrey" target="_blank" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+          <a href="https://zw.linkedin.com/in/warren-nyanhete-215863333" target="_blank" aria-label="LinkedIn"><i class="bx bxl-linkedin-square"></i></a>
+        </div>
+
+        <div class="menu-icon" aria-label="Menu"><i class='bx bx-menu'></i></div>
+      </header>
+
+      <div class="sidebar">
+        <div class="close-icon" aria-label="Close menu">
+          <i class='bx bx-x'></i>
+        </div>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#info-section">About</a></li>
+          <li><a href="#skills-section">Skills</a></li>
+          <li><a href="#my-projects">Projects</a></li>
+        </ul>
+        <div class="social-icons">
+          <a href="https://github.com/WarrenTrey" target="_blank" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+          <a href="https://wa.me/263713983192" target="_blank" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+          <a href="https://zw.linkedin.com/in/warren-nyanhete-215863333" target="_blank" aria-label="LinkedIn"><i class="bx bxl-linkedin-square"></i></a>
+        </div>
+      </div>
+
+      <div class="blackhole-box">
+        <video
+          loop
+          autoplay
+          muted
+          playsinline
+          webkit-playsinline
+          src="videos/blackhole.mp4"
+          type="video/mp4"
+        ></video>
+      </div>
+      
+      <section class="hero">
+        <div class="hero-info autoBlur">
+          <div class="hero-info-title">
+            <i class="bx bxl-sketch"></i>
+            Software Developer Portfolio
+          </div>
+
+          <h1>
+            Providing <span class="gradient">the best</span> Project
+            <span class="gradient">Experience</span>
+          </h1>
+
+          <p>
+            I'm a Software developer with experience in website, mobile and
+            software development. Check out my skills.
+          </p>
+          <button onclick="window.location.href='mailto:warrennyanhetet@gmail.com';" aria-label="Contact me via email"><i class="bx bx-send"></i>Contact Me</button>
+        </div>
+        <div class="hero-vid-box">
+          <video class="autoBlur"
+            autoplay
+            loop
+            muted
+            playsinline
+            webkit-playsinline
+            src="videos/hero-video.mp4"
+            type="video/mp4"
+          ></video>
+        </div>
+        <a href="#info-section" class="scroll-down" aria-label="Scroll down"></a>
+      </section>
+
+      <section class="info-section" id="info-section">
+        <h1 class="section-title autoDisplay">Hello, There</h1>
+        <div class="info-cards">
+          <div class="card">
+            <h1>Hi there, I'm Warren</h1>
+            <p>
+              I have honed my skills in frontend and backend development,
+              creating dynamic and responsive website.
+            </p>
+            <img src="images/grid1.png" alt="About Warren" loading="lazy" />
+          </div>
+
+          <div class="card">
+            <h1>Tech Stack</h1>
+            <p>
+              I specialize in a variety of languages, frameworks and tools that
+              allow me to build robust and scalable applications.
+            </p>
+            <img src="images/grid2.png" alt="Tech stack" loading="lazy" />
+          </div>
+
+          <div class="card">
+            <h1>I'm very flexible with time zone communications & locations</h1>
+            <p>
+              I'm based in Harare, Zimbabwe and open to remote work worldwide.
+            </p>
+            <video
+              autoplay
+              loop
+              muted
+              playsinline
+              webkit-playsinline
+              src="videos/glob.mp4"
+              type="video/mp4"
+            ></video>
+            <button onclick="window.location.href='mailto:warrennyanhetet@gmail.com';" aria-label="Contact me"><i class="bx bx-link-external"></i>Contact Me</button>
+          </div>
+
+          <div class="card">
+            <h1>My passion for Coding</h1>
+            <p>
+              I love solving problems and building things through code.
+              Programming isn't just my profession, it's my passion. I enjoy
+              exploring new technologies and enhancing my skills.
+            </p>
+            <img src="images/grid4.png" alt="Coding passion" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="my-projects" id="my-projects">
+        <h1 class="section-title autoDisplay">My Projects</h1>
+        <div class="project-card">
+          <div class="project-vidbox autoBlur">
+            <video id="projectVideo1" src="videos/Super delicious food.mp4" muted playsinline webkit-playsinline></video>
+            <div class="hover-sign"></div>
+          </div>
+
+          <div class="project-info fadeInRight">
+            <h1>Delicious <span class="gradient">Food</span> Website</h1>
+            <p>
+              Welcome to Foodie, where delicious flavors meet cozy<br>
+              ambian. Explore our menu, featuring fresh, locally<br>
+              sourced ingredients and expertly crafted dishes. Enjoy<br>
+              online ordering reservations and exclusive offers.<br>
+              Taste the difference today!
+            </p>
+            <button onclick="window.open('https://warrentrey.github.io/Fast-Food-Website/', '_blank')" aria-label="View food website"><i class="bx bx-link-external"></i>Website</button>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-vidbox autoBlur">
+            <video id="projectVideo2" src="videos/Responsive watches website.mp4" muted playsinline webkit-playsinline></video>
+          </div>
+
+          <div class="project-info fadeInRight">
+            <h1>Watches <span class="gradient">Website</span></h1>
+            <p>
+              Explore my Watches website design, your destination<br> 
+              for exquisite timepieces. From elegant luxury watches<br>
+              to durable sports models, each piece combines<br>
+              craftsmanship and style. Shop with confidence, enjoy<br>
+              detailed specifications and find the perfect watch <br>
+              to match your lifestyle.
+            </p>
+            <button onclick="window.open('https://warrentrey.github.io/Watches-Website-Design/', '_blank')" aria-label="View watches website"><i class="bx bx-link-external"></i>Website</button>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-vidbox autoBlur">
+            <video id="projectVideo3" src="videos/Get Quality Furniture.mp4" muted playsinline webkit-playsinline></video>
+          </div>
+
+          <div class="project-info fadeInRight">
+            <h1>Quality <span class="gradient">Furniture</span> Website</h1>
+            <p>
+              Discover premium furniture at our Quality website,<br> 
+              where style meets comfort. Browse our carefully<br>
+              curated collection of handcrafted, durable pieces<br> 
+              for every room.With personalized design options and <br>
+              seamless online shopping, transform your space with<br>
+              timeless elegance.
+            </p>
+            <button onclick="window.open('https://warrentrey.github.io/E-Commerce-Furniture-Website/', '_blank')" aria-label="View furniture website"><i class="bx bx-link-external"></i>Website</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills-section" id="skills-section">
+        <h1 class="section-title autoDisplay">My Skills</h1>
+
+        <div class="skills-box">
+          <img
+            class="skills-image"
+            src="images/digital brain.png"
+            alt="Digital brain representing skills"
+            loading="lazy"
+          />
+          <div class="designer autoDisplay">
+            <h1 class="gradient">Designer<i class="bx bx-laptop"></i></h1>
+            <p>
+              I have expertise in HTML, CSS, JavaScript and design tools like
+              Figma and Adobe Photoshop. My strength lies in blending aesthetics
+              with functionality to create seamless user experiences.
+            </p>
+          </div>
+
+          <div class="coder autoDisplay">
+            <h1 class="gradient">Coder<i class="bx bx-code"></i></h1>
+            <p>
+              I use frameworks like React, Laravel and Django. I also have
+              experience with database management using MySQL and MongoDB.
+            </p>
+          </div>
+
+          <div
+            class="slider"
+            reverse="true"
+            style="--width: 100px; --height: 100px; --quantity: 9"
+          >
+          <div class="list">
+            <div class="item" style="--position: 1">
+              <img src="images/1.png" alt="HTML logo" loading="lazy" />
+            </div>
+            <div class="item" style="--position: 2">
+              <img src="images/2.png" alt="CSS logo" loading="lazy" />
+            </div>
+            <div class="item" style="--position: 3">
+              <img src="images/3.png" alt="JavaScript logo" loading="lazy" />
+            </div>
+            <div class="item" style="--position: 4">
+              <img src="images/4.png" alt="React logo" loading="lazy" />
+            </div>
+            <div class="item" style="--position: 5">
+              <img src="images/5.png" alt="Node.js logo" loading="lazy" />
+            </div>
+            <div class="item" style="--position: 6">
+              <img src="images/6.png" alt="Python logo" loading="lazy" />
+            </div>
+            <div class="item" style="--position: 7">
+              <img src="images/7.png" alt="MongoDB logo" loading="lazy" />
+            </div>
+            <div class="item" style="--position: 8">
+              <img src="images/8.png" alt="MySQL logo" loading="lazy" />
+            </div>
+            <div class="item" style="--position: 9">
+              <img src="images/9.png" alt="Git logo" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section">
+        <h1 class="section-title autoDisplay">
+          Let's talk🙂
+        </h1>
+        <div class="social-box autoBlur">
+          <a href="tel:+263713983192" aria-label="Call me"><i class='bx bxs-phone-call'></i> +263 71 398 3192</a>
+          <a href="https://t.me/Warren" target="_blank" aria-label="Telegram"><i class='bx bxl-telegram'></i>Telegram</a>
+          <a href="https://zw.linkedin.com/in/warren-nyanhete-215863333" target="_blank" aria-label="LinkedIn"><i class='bx bxl-linkedin-square'></i>LinkedIn</a>
+
+          <div class="social-icons">
+            <a href="https://x.com/wadzo776" target="_blank" aria-label="X (Twitter)"><i class='bx bx-x'></i></a>
+            <a href="https://www.facebook.com/Warren Nyanhete" target="_blank" aria-label="Facebook"><i class='bx bxl-facebook-circle'></i></a>
+            <a href="https://www.instagram.com/warrennyanhetet" target="_blank" aria-label="Instagram"><i class='bx bxl-instagram-alt'></i></a>
+          </div>
+        </div>
+        
+        <div class="contact-box autoBlur">
+          <p>Whether you want to build a new website, improve your existing platform, or bring a unique project to file. I'm here to help.</p>
+          
+          <form id="contactForm" onsubmit="return false;">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required placeholder="Enter your full name"/>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required placeholder="Enter your email"/>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required placeholder="Share your thoughts..." rows="4"></textarea>
+            </div>
+
+            <button type="submit" onclick="sendMail()" aria-label="Send message">
+              <i class='bx bx-send'></i> Send Message
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <footer>
+        <h1>Copyright © Warren, Made with 💖 by Warren Trey</h1>
+      </footer>
+    </div>
+    
+    <!-- Optimized JavaScript -->
+    <script src="app.js" defer></script>
+    
+    <!-- Mobile-specific JavaScript -->
+    <script>
+      (function() {
+        const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+        
+        if (isMobile) {
+          // Handle video playback on mobile
+          const videos = document.querySelectorAll('video');
+          videos.forEach(video => {
+            video.setAttribute('playsinline', '');
+            video.setAttribute('webkit-playsinline', '');
+            
+            // Ensure videos are muted for autoplay
+            if (video.autoplay) {
+              video.muted = true;
+            }
+          });
+          
+          // Pause videos when not visible to save battery
+          const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              const video = entry.target;
+              if (entry.isIntersecting) {
+                if (video.dataset.paused && video.paused) {
+                  video.play().catch(() => {});
+                }
+              } else {
+                if (!video.paused) {
+                  video.pause();
+                  video.dataset.paused = true;
+                }
+              }
+            });
+          }, { threshold: 0.3 });
+          
+          videos.forEach(video => observer.observe(video));
+          
+          // Fix 100vh issue on mobile
+          const setVH = () => {
+            const vh = window.innerHeight * 0.01;
+            document.documentElement.style.setProperty('--vh', `${vh}px`);
+          };
+          
+          window.addEventListener('resize', setVH);
+          window.addEventListener('orientationchange', setVH);
+          setVH();
+          
+          // Update hero height
+          const hero = document.querySelector('.hero');
+          if (hero) {
+            hero.style.minHeight = 'calc(var(--vh, 1vh) * 100)';
+          }
+        }
+        
+        // Form handling
+        const form = document.getElementById('contactForm');
+        if (form) {
+          form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const button = this.querySelector('button[type="submit"]');
+            const originalText = button.innerHTML;
+            button.innerHTML = 'Sending...';
+            button.disabled = true;
+            
+            if (typeof sendMail === 'function') {
+              sendMail().finally(() => {
+                button.innerHTML = originalText;
+                button.disabled = false;
+              });
+            } else {
+              // Fallback if sendMail not defined
+              setTimeout(() => {
+                button.innerHTML = originalText;
+                button.disabled = false;
+                alert('Message sent! (Demo)');
+                this.reset();
+              }, 1000);
+            }
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
